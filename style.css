@@ -1,0 +1,74 @@
+body {
+    background-color: #f8f9fa;
+    background-image: url("https://img.freepik.com/premium-psd/abstract-neon-lights_538547-12926.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #d4a373;
+    font-style: italic;
+}
+button:hover {
+    color: #d4a373;
+}
+#y {
+    border: 2px solid #d4a373;
+}
+div {
+    border: 2px solid gray;
+}
+nav a {
+    display: block;
+}
+button {
+    margin: 10px;
+}
+h1, p, h2, h3, th {
+    text-align: center;
+}
+.u {
+    display: inline;
+}
+footer {
+    margin-top: 40px;
+}
+#i {
+    text-align: left;
+}
+fieldset {
+    max-width: 600px;
+}
+table, th, td {
+    border-collapse: collapse;
+    border: 3px solid black;
+    padding: 8px;
+}
+table {
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    height: 300px;
+}
+img {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    width: 80%;
+    height: 400px;
+}
+#o {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+button {
+    padding-bottom: 14px;
+    padding-top: 14px;
+    padding-right: 28px;
+    padding-left: 28px;
+    border-radius: 7px;
+    font-size: 16px;
+}
+html {
+    scroll-behavior: smooth;
+}
